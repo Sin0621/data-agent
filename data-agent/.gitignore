@@ -16,3 +16,6 @@ data/*.db
 data/*.duckdb
 data/*.parquet
 logs/
+notes/
+personal/
+resume/
